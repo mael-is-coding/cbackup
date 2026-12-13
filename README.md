@@ -1,3 +1,7 @@
+# CBackup
+
+> The CLI is called `cb`
+
 When i distro hop, i'm tired of losing data, or delaying the distro-hopping because backing up is a bothersome process (looking for what to save, where it is, running all the cp -r commands, getting them wrong because that's what i do), saving `node_modules` by accident.... Plus, forgetting what i have installed is a hassle when i configure my new operating system.
 
 So i've thought about making a series of simple, configurable CLI save-scripts that are easy to call and tweak to save everything that needs to be saved on your computer
